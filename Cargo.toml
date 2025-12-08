@@ -11,7 +11,7 @@ tokio = { version = "1.48.0", features = ["rt-multi-thread", "macros", "fs", "sy
 reqwest = { version = "0.12.24", features = ["json", "gzip", "brotli", "deflate", "rustls-tls", "stream"] }
 serde = { version = "1.0.228", features = ["derive"] }
 tracing = "0.1.43"
-tracing-subscriber = { version = "0.3.20", features = ["fmt", "env-filter"] }
+tracing-subscriber = { version = "0.3.22", features = ["fmt", "env-filter"] }
 anyhow = "1.0.100"
 serde_yaml = "0.9.34"
 thiserror = "2.0.17"
