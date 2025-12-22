@@ -16,7 +16,7 @@ anyhow = "1.0.100"
 serde_yaml = "0.9.34"
 thiserror = "2.0.17"
 clap = { version = "4.5.53", features = ["derive"] }
-axum = "0.8.7"
+axum = "0.8.8"
 futures-util = "0.3.31"
 http-body-util = "0.1.1"
 http-body = "1.0.1"
